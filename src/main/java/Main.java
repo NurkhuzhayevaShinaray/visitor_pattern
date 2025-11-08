@@ -14,7 +14,7 @@ public class Main {
         Action healingAction = new Healing();
 
         Character warrior = new Warrior("Thor", 100, 95);
-        Character mage = new Mage("Gandalf", 85, 70);
+        Character mage = new Mage("Gandalf", 40, 70);
         Character archer = new Archer("Legolas", 75, 65);
 
         warrior.play(damageAction);
@@ -24,5 +24,9 @@ public class Main {
         warrior.play(defenseAction);
         mage.play(defenseAction);
         archer.play(defenseAction);
+
+        warrior.play(healingAction);
+        mage.play(healingAction);
+        archer.play(healingAction);
     }
 }

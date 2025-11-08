@@ -11,6 +11,8 @@ public class Healing implements Action{
         int healing = warrior.getStrength() / 5;
         int newHealth = warrior.getHealth()+ healing;
         System.out.println(warrior.getName() + "'s health only half left, needs to heal: "+ healing+" = " + newHealth);
+        } else {
+            System.out.println(warrior.getName()+ " don't need healing");
         }
     }
     @Override
@@ -19,6 +21,8 @@ public class Healing implements Action{
             int healing = mage.getMana() / 7;
             int newHealth = mage.getHealth()+ healing;
             System.out.println(mage.getName() + "'s health only half left, needs to heal: "+ healing+" = " + newHealth);
+        } else {
+            System.out.println(mage.getName() +" don't need to heal");
         }
     }
     @Override
@@ -27,6 +31,8 @@ public class Healing implements Action{
             int healing = archer.getSharpshooting() / 3;
             int newHealth = archer.getHealth()+ healing;
             System.out.println(archer.getName() + "'s health only half left, needs to heal: "+ healing+" = " + newHealth);
+    } else {
+            System.out.println(archer.getName()+" don't need healing");
         }
     }
 }
